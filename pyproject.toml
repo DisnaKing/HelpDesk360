@@ -1,0 +1,27 @@
+[project]
+name = "helpdesk360"
+version = "0.1.0"
+description = "Sistema piloto de clasificación de tickets y consulta documental con fuentes para València HelpDesk 360"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas",
+    "scikit-learn",
+    "fastapi",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter",
+    "ipykernel",
+    "httpx",
+    "pytest",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["proves"]
